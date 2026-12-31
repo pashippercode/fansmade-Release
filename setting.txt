@@ -1,7 +1,7 @@
 # FANSMADE Chart Editor Settings & Keybindings (setting.txt)
-# Version: v26.12.24
+# Version: v27.1.1
 # Format: key=value (includes editor settings, auto-save interval, and kb_* hotkeys)
-version=v26.12.24
+version=v27.1.1
 colonStyle=majdata
 gridSnapCoord=0.25
 wheelAccelMult=4
